@@ -1,0 +1,7 @@
+Age,Gender,Systolic_BP,Diastolic_BP,Heart_Rate,Cholesterol,Temperature
+45,Male,120,80,72,190,98.6
+30,Female,135,90,88,220,99.1
+130,Other,200,100,45,260,97.8
+60,Alien,85,70,35,180,102.5
+28,Female,250,95,190,300,100.0
+-5,Male,300,60,60,210,98.7
